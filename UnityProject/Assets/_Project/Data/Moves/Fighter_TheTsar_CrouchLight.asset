@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1249cf513c3e79744bc4b7301b566206, type: 3}
+  m_Name: Fighter_TheTsar_CrouchLight
+  m_EditorClassIdentifier: Fighter.Data::Fighter.Data.MoveDataSO
+  MoveId: 5
+  DisplayName: Low Shin Jab
+  Category: 0
+  RequiredMotion: 0
+  RequiredButton: 0
+  Height: 0
+  Damage: 30000
+  ChipDamage: 0
+  GuardDamage: 35
+  MeterGain: 50
+  MeterCost: 0
+  HitstunFrames: 13
+  BlockstunFrames: 9
+  HitstopFrames: 4
+  CausesWallBounce: 0
+  CausesGroundBounce: 0
+  HasSuperArmor: 0
+  Frames:
+  - Sprite: {fileID: 21300000, guid: 61ca30ca5997e9a4dae46492cdc81b5e, type: 3}
+    HoldFrames: 14
+    Hurtboxes: []
+    Hitboxes:
+    - Center: {x: 1.0249939, y: 0.49999237}
+      Size: {x: 1.4500122, y: 0.80000305}
+    VfxAnchorOffset: {x: 0, y: 0}
+    SfxEventId: 

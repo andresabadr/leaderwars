@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1f05e94934e764745af823296c7ef888, type: 3}
+  m_Name: Fighter_04_THECROWNSOVEREIGN
+  m_EditorClassIdentifier: Fighter.Game25D::Fighter.Characters.FighterDataSO
+  CharacterId: 4
+  DisplayName: THE CROWN SOVEREIGN
+  ArchetypeTitle: ROYAL FOOTSIES / SCEPTER
+  SatiricalTagline: Commanding scepter reach, royal velvet cape & Imperial Verdict.
+  PropKind: 4
+  Stats:
+    Power: 8
+    Speed: 6
+    Range: 9
+    Defense: 8
+    Chaos: 6
+  PrimaryOutfitColor: {r: 0.58, g: 0.08, b: 0.18, a: 1}
+  SecondaryOutfitColor: {r: 0.96, g: 0.78, b: 0.2, a: 1}
+  AccentMetalColor: {r: 0.95, g: 0.94, b: 0.96, a: 1}
+  RimGlowColor: {r: 1, g: 0.82, b: 0.28, a: 1}
+  SkinColor: {r: 0.95, g: 0.78, b: 0.68, a: 1}
+  HairColor: {r: 0.84, g: 0.84, b: 0.88, a: 1}
+  BodyScale: 1.02
+  ShoulderWidth: 1
+  PortraitSprite: {fileID: 0}
+  Assists:
+  - {fileID: 11400000, guid: c6984d3ec87e12c449250ec1f8e4b5cc, type: 2}
+  - {fileID: 11400000, guid: 74e5d0b0374bbbc49bf86c586356b3b0, type: 2}
+  - {fileID: 11400000, guid: a225a147bbf81a345baa2994869e4227, type: 2}
+  WinQuotes:
+  - '"Kneel before superior neutral spacing!"'
+  - '"By Royal Decree, this match is adjourned."'

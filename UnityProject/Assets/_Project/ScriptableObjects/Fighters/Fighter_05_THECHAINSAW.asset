@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1f05e94934e764745af823296c7ef888, type: 3}
+  m_Name: Fighter_05_THECHAINSAW
+  m_EditorClassIdentifier: Fighter.Game25D::Fighter.Characters.FighterDataSO
+  CharacterId: 5
+  DisplayName: THE CHAINSAW
+  ArchetypeTitle: HYPER RUSHDOWN / BERSERKER
+  SatiricalTagline: Blazing speed, electric flying kicks & AFUERA!! Maximum Cut.
+  PropKind: 5
+  Stats:
+    Power: 9
+    Speed: 10
+    Range: 7
+    Defense: 5
+    Chaos: 10
+  PrimaryOutfitColor: {r: 0.12, g: 0.12, b: 0.16, a: 1}
+  SecondaryOutfitColor: {r: 1, g: 0.86, b: 0.16, a: 1}
+  AccentMetalColor: {r: 0.68, g: 0.28, b: 0.96, a: 1}
+  RimGlowColor: {r: 1, g: 0.88, b: 0.22, a: 1}
+  SkinColor: {r: 0.93, g: 0.74, b: 0.6, a: 1}
+  HairColor: {r: 0.24, g: 0.16, b: 0.1, a: 1}
+  BodyScale: 0.99
+  ShoulderWidth: 0.94
+  PortraitSprite: {fileID: 0}
+  Assists:
+  - {fileID: 11400000, guid: 68756be9b6f10c0469ac7298cadbef5f, type: 2}
+  - {fileID: 11400000, guid: d726b077535269d4eb438fc205fd8b9d, type: 2}
+  - {fileID: 11400000, guid: abce5bbce215cb54b998dab9030e3f03, type: 2}
+  WinQuotes:
+  - '"AFUERA!! That entire health bar just got cut in half!"'
+  - '"Maximum speed, zero brakes, pure combo chaos!"'

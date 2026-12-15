@@ -1,0 +1,113 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0c6480d07219a1441a3fd55a020b2bf0, type: 3}
+  m_Name: AnimBank_09_TheChancellor
+  m_EditorClassIdentifier: Fighter.Game25D::Fighter.Animation.FighterAnimationBankSO
+  CharacterId: 9
+  CharacterCodeName: TheChancellor
+  Bank:
+    Idle: {fileID: 21300000, guid: 5c779abceb06fa944a93951800e379e7, type: 3}
+    IdleB1: {fileID: 21300000, guid: fdaf6113bfeab6f4db661b03fa088e51, type: 3}
+    IdleB2: {fileID: 21300000, guid: 7b0f4f6184e28794b93dcd44c6c9d08d, type: 3}
+    Anticipation: {fileID: 21300000, guid: a28dfc968c5e7b542ac0ba5e4a8879f1, type: 3}
+    Crouch: {fileID: 21300000, guid: f51dc188f27f202499a303fae5f79cd7, type: 3}
+    AttackLight: {fileID: 21300000, guid: b1bd23bd9814c364692c0db091380dd3, type: 3}
+    SmearLight: {fileID: 21300000, guid: d267ebe94c9874e4eab1b7b5366b41df, type: 3}
+    AttackHeavy: {fileID: 21300000, guid: 2ae13322e110c2446a293d8fc2059ec6, type: 3}
+    SmearHeavy: {fileID: 21300000, guid: 4a37a5ca578f0fc4a83f3992660f3cf4, type: 3}
+    Launcher: {fileID: 21300000, guid: 6d5a81540c1acf34ea192c7a6bfb8c4e, type: 3}
+    SmearLauncher: {fileID: 21300000, guid: f98536963c4bfc541a65f876b377b108, type: 3}
+    Special: {fileID: 21300000, guid: d15eef2901fe5484089012b251eb9fc0, type: 3}
+    SmearSpecial: {fileID: 21300000, guid: 914aa30ece65e41488a966bf0a1771d2, type: 3}
+    Guard: {fileID: 21300000, guid: 9e653cf800fe8e74d83f9c92b75e63ef, type: 3}
+    Hitstun: {fileID: 21300000, guid: 454ddc3846180154d931c35c2b2f224e, type: 3}
+    Victory: {fileID: 21300000, guid: f94345e5097e49346bf032736e7fdc13, type: 3}
+    IdleCycle:
+    - {fileID: 21300000, guid: 078730d18a364564f8ac28f0c30e590e, type: 3}
+    - {fileID: 21300000, guid: e0f33da15ac402a44b11747cbc7c7e10, type: 3}
+    - {fileID: 21300000, guid: fdaf6113bfeab6f4db661b03fa088e51, type: 3}
+    - {fileID: 21300000, guid: 62496bf0dc1137c498039a597b4616fd, type: 3}
+    - {fileID: 21300000, guid: 975a31967ea3e2241912ab6a3c44d68d, type: 3}
+    - {fileID: 21300000, guid: 18beca2e174a5dc44bb448a922f91c8d, type: 3}
+    - {fileID: 21300000, guid: 7b0f4f6184e28794b93dcd44c6c9d08d, type: 3}
+    - {fileID: 21300000, guid: 4c070a555b082894490765ffabb4988c, type: 3}
+    WalkForwardCycle:
+    - {fileID: 21300000, guid: 75f3aaf6878603a41a98232584094049, type: 3}
+    - {fileID: 21300000, guid: 4ef887a42769efa409d606835d93c7a6, type: 3}
+    - {fileID: 21300000, guid: 3b48757a41a997346a5a80e90c1531d7, type: 3}
+    - {fileID: 21300000, guid: 6d2b30c4e6457644399ef596c591f91e, type: 3}
+    - {fileID: 21300000, guid: 2eaafd7ff1ab84046bfc6001ec4fb79e, type: 3}
+    - {fileID: 21300000, guid: d8dda6ff85fe09544a7e6e637743617f, type: 3}
+    WalkBackCycle:
+    - {fileID: 21300000, guid: a24c0f69b9d09be41a78939d15361bc6, type: 3}
+    - {fileID: 21300000, guid: 28957f87151857046995a9d7db9a795e, type: 3}
+    - {fileID: 21300000, guid: 948e034281fd8ed488377108b670beab, type: 3}
+    - {fileID: 21300000, guid: 00a150e4087788a45abcdc0d856fe9fd, type: 3}
+    - {fileID: 21300000, guid: 50d310f64800dba47b32ebd9bfc49e12, type: 3}
+    - {fileID: 21300000, guid: 760d520067313494d8eb32039d50ac93, type: 3}
+    CrouchFrames:
+    - {fileID: 21300000, guid: ee77d379550466146a9c102b246477dc, type: 3}
+    - {fileID: 21300000, guid: 67b0109c6d103c24892a995951afd386, type: 3}
+    - {fileID: 21300000, guid: 78aa1e58e8bda804e9e38268ee8d3be8, type: 3}
+    DashFrames:
+    - {fileID: 21300000, guid: ea17b7b14cba6514cb47f218ceb4c957, type: 3}
+    - {fileID: 21300000, guid: fb1c9b2ee6ffa5445a11109549bbf212, type: 3}
+    - {fileID: 21300000, guid: 0cc7d145d53c9a747917a2bfdc75d07c, type: 3}
+    AirFrames:
+    - {fileID: 21300000, guid: 0ed9b1b610a301e4faca8e9cf8812d1d, type: 3}
+    - {fileID: 21300000, guid: 8d45e4165645ed54491969c6a4f891b1, type: 3}
+    - {fileID: 21300000, guid: b90903dc09033db4e9cf1bd212f7d519, type: 3}
+    - {fileID: 21300000, guid: 33390905fef1e7a4eaa059fc44b8880f, type: 3}
+    JumpForwardFrames:
+    - {fileID: 21300000, guid: c7e8b6b0b9b025943903df96f7e2acc8, type: 3}
+    - {fileID: 21300000, guid: 5e4b8d0be91fb964f9ef795a51cab174, type: 3}
+    - {fileID: 21300000, guid: dfc13b1a625112147b4e22915bc8c4eb, type: 3}
+    - {fileID: 21300000, guid: 2e1abf9734c95134ca2befbec8e609fb, type: 3}
+    - {fileID: 21300000, guid: f61d46d03875c3f47804ade2b9012f76, type: 3}
+    - {fileID: 21300000, guid: fe67b640dfe4b964faefdd7898f72df9, type: 3}
+    JumpBackFrames:
+    - {fileID: 21300000, guid: 18e6f7fc73d6fbe42b08d0530e6a5a89, type: 3}
+    - {fileID: 21300000, guid: 334249cab50fe7c4c94aabcbb851fa09, type: 3}
+    - {fileID: 21300000, guid: a5ff97ff8da41d445917990e93cc100b, type: 3}
+    - {fileID: 21300000, guid: 104be427215d22e4aafa32a6a795bae0, type: 3}
+    - {fileID: 21300000, guid: 08d164e2c72e34945be16d3ea8b41265, type: 3}
+    - {fileID: 21300000, guid: 726297f1ebbf9f749b7ff946f3441518, type: 3}
+    RollFrames:
+    - {fileID: 21300000, guid: 5516a4795c4eecf43850bfb6b83157f4, type: 3}
+    - {fileID: 21300000, guid: 77158c8b9c0eb5b49917b25bd1ff5adc, type: 3}
+    - {fileID: 21300000, guid: bc4aa503ef0f41542b83d6cae21be7b9, type: 3}
+    - {fileID: 21300000, guid: 1ebb3eeddfe9a194ba4627b4f06db510, type: 3}
+    - {fileID: 21300000, guid: 210effc4baf53dc45bf24e1911d51b5c, type: 3}
+    - {fileID: 21300000, guid: ad2420ae3b7cdf043ab40dd7231be29d, type: 3}
+    LightStart: {fileID: 21300000, guid: e0d430f26119df348a2af14c07fa21f2, type: 3}
+    LightRec1: {fileID: 21300000, guid: 387e7021281cca64daae3bc799b4130b, type: 3}
+    LightRec2: {fileID: 21300000, guid: 6410b8b0c911d4d47a48351decb3d8a2, type: 3}
+    HeavyStart: {fileID: 21300000, guid: 2369d2dc89cfae64e8249f5270216f39, type: 3}
+    HeavyRec1: {fileID: 21300000, guid: 02580f4fdc9285449b1d10f5b9eb761e, type: 3}
+    HeavyRec2: {fileID: 21300000, guid: 1b1c84af713e6394483d8c8291fbc926, type: 3}
+    LaunchStart: {fileID: 21300000, guid: 90d95a7927e9de645a38e26e27a71735, type: 3}
+    LaunchRec1: {fileID: 21300000, guid: 68369ec5ccb98fa46a5776214a861329, type: 3}
+    LaunchRec2: {fileID: 21300000, guid: d8e5c3d3ea92664479175ff13563348b, type: 3}
+    SpecStart: {fileID: 21300000, guid: 5475a26e7aaad4f4686d58e0cee48d93, type: 3}
+    SpecRec1: {fileID: 21300000, guid: 1e6ca308ec68db04389587d925b506e3, type: 3}
+    SpecRec2: {fileID: 21300000, guid: 7f96f11691a3e4a4ebfe3bfa0927627c, type: 3}
+    GuardIn: {fileID: 21300000, guid: 1f33665db59f14e41b03ab17c14260ee, type: 3}
+    GuardPush: {fileID: 21300000, guid: 7bc95f8dbc292124390eda76b2339a21, type: 3}
+    Hit0: {fileID: 21300000, guid: 02ee42f570e71d94390114a88ded4820, type: 3}
+    Hit2: {fileID: 21300000, guid: 5fb4d24268f1c8a43a46337fce71a1fe, type: 3}
+    Hit3: {fileID: 21300000, guid: da3a2428bcdf7e34a87d68745adf7fdf, type: 3}
+    KdFall: {fileID: 21300000, guid: 08bc98df612b50841814cba84d41462b, type: 3}
+    KdGround: {fileID: 21300000, guid: 8c7d24b87424bf245b541b4bc33cbe08, type: 3}
+    Wakeup0: {fileID: 21300000, guid: ad81c41b721413d49baa56f950576653, type: 3}
+    Wakeup1: {fileID: 21300000, guid: e23c0bda527fb094ab31f874ff34b9ed, type: 3}
+    Vic0: {fileID: 21300000, guid: c793188b3c0a135439ffc982fec678c6, type: 3}
+    Vic1: {fileID: 21300000, guid: dfc274442d6f3684cbdb7050268dae93, type: 3}

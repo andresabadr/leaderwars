@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 383d764544e757f439340e5e7c2d78bf, type: 3}
+  m_Name: Fighter_TheTsar
+  m_EditorClassIdentifier: Fighter.Data::Fighter.Data.FighterDefinitionSO
+  CharacterId: 1
+  DisplayName: THE TSAR
+  Subtitle: Rushdown / Judo & Sambo Grappler
+  MaxHealth: 980000
+  HasAirDash: 1
+  SelectPortraitHD: {fileID: 21300000, guid: 6357aa8d99eaf4c4bad200d66232cc73, type: 3}
+  HudPortraitNormal: {fileID: 21300000, guid: 6357aa8d99eaf4c4bad200d66232cc73, type: 3}
+  HudPortraitHit: {fileID: 21300000, guid: 6357aa8d99eaf4c4bad200d66232cc73, type: 3}
+  VsSplashArt: {fileID: 21300000, guid: 6357aa8d99eaf4c4bad200d66232cc73, type: 3}
+  PaletteAccents:
+  - {r: 1, g: 1, b: 1, a: 1}
+  - {r: 1, g: 0.9, b: 0.72, a: 1}
+  - {r: 0.76, g: 0.88, b: 1, a: 1}
+  - {r: 1, g: 0.78, b: 0.78, a: 1}
+  - {r: 0.84, g: 0.8, b: 1, a: 1}
+  - {r: 0.8, g: 1, b: 0.88, a: 1}
+  Assists:
+  - SlotType: 0
+    AssistName: Alpha Assist
+    Move: {fileID: 11400000, guid: 188942b1b7dfada4cb874ea42ca39768, type: 2}
+  - SlotType: 1
+    AssistName: Beta Assist
+    Move: {fileID: 11400000, guid: b58928b1ff1b6034ba4fea6c853ff2f7, type: 2}
+  - SlotType: 2
+    AssistName: Gamma Assist
+    Move: {fileID: 11400000, guid: f772641a18ba9b44c96847b5101a95d1, type: 2}
+  Moves:
+  - {fileID: 11400000, guid: 9ba243221b629454aba36e4c4e3bd779, type: 2}
+  - {fileID: 11400000, guid: c19538c8a8c5844468766db210798014, type: 2}
+  - {fileID: 11400000, guid: 8c4b74c83d4ebd1478af8bdeb6f6bcac, type: 2}
+  - {fileID: 11400000, guid: d9d6a81da566410479537a6bc3f5ad90, type: 2}
+  - {fileID: 11400000, guid: 182238e9b1860754686c7d266a02072a, type: 2}
+  - {fileID: 11400000, guid: 299e25627614c5945a869ef5c3d34930, type: 2}
+  - {fileID: 11400000, guid: 79bd948554f9818448cbbda541ce9720, type: 2}
+  - {fileID: 11400000, guid: aed47fe20bda3b847b79bf2c5e5ef7ea, type: 2}
+  - {fileID: 11400000, guid: 53e815af1f3390e4a9ddf06c2c13d208, type: 2}
+  - {fileID: 11400000, guid: afe4dc705198f9347a412731fb170857, type: 2}
+  - {fileID: 11400000, guid: a578f01ac6d0a1d488195d728e1fbf21, type: 2}
+  - {fileID: 11400000, guid: 188942b1b7dfada4cb874ea42ca39768, type: 2}
+  - {fileID: 11400000, guid: b58928b1ff1b6034ba4fea6c853ff2f7, type: 2}
+  - {fileID: 11400000, guid: f772641a18ba9b44c96847b5101a95d1, type: 2}
+  - {fileID: 11400000, guid: 6a6a55ac22197f44db7c65b28c1cf0db, type: 2}
+  - {fileID: 11400000, guid: 468bf183f124e684e8542131afa2670a, type: 2}
+  - {fileID: 11400000, guid: c1089d8b009f1fe4e974d78cd638418f, type: 2}

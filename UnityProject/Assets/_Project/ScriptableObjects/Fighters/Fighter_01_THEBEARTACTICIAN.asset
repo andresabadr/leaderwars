@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1f05e94934e764745af823296c7ef888, type: 3}
+  m_Name: Fighter_01_THEBEARTACTICIAN
+  m_EditorClassIdentifier: Fighter.Game25D::Fighter.Characters.FighterDataSO
+  CharacterId: 1
+  DisplayName: THE BEAR TACTICIAN
+  ArchetypeTitle: GRAPPLER / COUNTER-STRIKER
+  SatiricalTagline: Armored Siberian Rush, Judo Ippon Throws & Ice-Breaker Ground Pound.
+  PropKind: 1
+  Stats:
+    Power: 9
+    Speed: 7
+    Range: 6
+    Defense: 9
+    Chaos: 7
+  PrimaryOutfitColor: {r: 0.93, g: 0.94, b: 0.97, a: 1}
+  SecondaryOutfitColor: {r: 0.82, g: 0.14, b: 0.18, a: 1}
+  AccentMetalColor: {r: 0.12, g: 0.14, b: 0.18, a: 1}
+  RimGlowColor: {r: 0.24, g: 0.88, b: 1, a: 1}
+  SkinColor: {r: 0.94, g: 0.74, b: 0.6, a: 1}
+  HairColor: {r: 0.68, g: 0.58, b: 0.44, a: 1}
+  BodyScale: 1.03
+  ShoulderWidth: 1.1
+  PortraitSprite: {fileID: 21300000, guid: 6357aa8d99eaf4c4bad200d66232cc73, type: 3}
+  Assists:
+  - {fileID: 11400000, guid: 6314b1c5123c7674bac9fa9bdda378c5, type: 2}
+  - {fileID: 11400000, guid: cb3e1f5c2a3915f4ab880860d077d994, type: 2}
+  - {fileID: 11400000, guid: a2a92dde22754ff489839941a737ff57, type: 2}
+  WinQuotes:
+  - '"Tactical discipline. Three enter the arena, only one strategy remains."'
+  - '"Your defense cracked faster than Siberian ice."'

@@ -1,0 +1,1250 @@
+fileFormatVersion: 2
+guid: 4c687feddd2bb3e4b854b567d52b1cdf
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3855283822734163902
+    second: Layer3_MidProps_0
+  - first:
+      213: 3917409850378576071
+    second: Layer3_MidProps_1
+  - first:
+      213: 2778062554356691283
+    second: Layer3_MidProps_2
+  - first:
+      213: -703623223940907329
+    second: Layer3_MidProps_3
+  - first:
+      213: -2946237143829637334
+    second: Layer3_MidProps_4
+  - first:
+      213: 8552856108957786188
+    second: Layer3_MidProps_5
+  - first:
+      213: -3617288208176889111
+    second: Layer3_MidProps_6
+  - first:
+      213: 7217780352984238273
+    second: Layer3_MidProps_7
+  - first:
+      213: -2196806822649327322
+    second: Layer3_MidProps_8
+  - first:
+      213: -1993021036321638085
+    second: Layer3_MidProps_9
+  - first:
+      213: 3707525492259045477
+    second: Layer3_MidProps_10
+  - first:
+      213: 6709224436051779144
+    second: Layer3_MidProps_11
+  - first:
+      213: -489417228973119207
+    second: Layer3_MidProps_12
+  - first:
+      213: -7141142344228295462
+    second: Layer3_MidProps_13
+  - first:
+      213: -4274195853213125862
+    second: Layer3_MidProps_14
+  - first:
+      213: -3116183440474807939
+    second: Layer3_MidProps_15
+  - first:
+      213: 6252059750470238863
+    second: Layer3_MidProps_16
+  - first:
+      213: 3385855020741500608
+    second: Layer3_MidProps_17
+  - first:
+      213: 4568186790681336812
+    second: Layer3_MidProps_18
+  - first:
+      213: -4203751084446591079
+    second: Layer3_MidProps_19
+  - first:
+      213: 8896070046455823259
+    second: Layer3_MidProps_20
+  - first:
+      213: -1091983268737052847
+    second: Layer3_MidProps_21
+  - first:
+      213: -6373831142445115935
+    second: Layer3_MidProps_22
+  - first:
+      213: -8953909246565293227
+    second: Layer3_MidProps_23
+  - first:
+      213: -169504986042411392
+    second: Layer3_MidProps_24
+  - first:
+      213: 4467810745143976341
+    second: Layer3_MidProps_25
+  - first:
+      213: 887783621299675736
+    second: Layer3_MidProps_26
+  - first:
+      213: 4565407438968601339
+    second: Layer3_MidProps_27
+  - first:
+      213: 4705338736717866833
+    second: Layer3_MidProps_28
+  - first:
+      213: 2654811308955533342
+    second: Layer3_MidProps_29
+  - first:
+      213: -6152032944533637177
+    second: Layer3_MidProps_30
+  - first:
+      213: -2084211145303680179
+    second: Layer3_MidProps_31
+  - first:
+      213: 447739863826021400
+    second: Layer3_MidProps_32
+  - first:
+      213: -7533345994864093456
+    second: Layer3_MidProps_33
+  - first:
+      213: 4993606387286088587
+    second: Layer3_MidProps_34
+  - first:
+      213: -6627536264350718392
+    second: Layer3_MidProps_35
+  - first:
+      213: 4883414463110364732
+    second: Layer3_MidProps_36
+  - first:
+      213: 540811616713042442
+    second: Layer3_MidProps_37
+  - first:
+      213: -5941430519945930087
+    second: Layer3_MidProps_38
+  - first:
+      213: 6212150881345126897
+    second: Layer3_MidProps_39
+  - first:
+      213: -7090469998266411818
+    second: Layer3_MidProps_40
+  - first:
+      213: -1450339918430261955
+    second: Layer3_MidProps_41
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Layer3_MidProps_0
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 701
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 240ce951ac74f7ac0800000000000000
+      internalID: -3855283822734163902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer3_MidProps_1
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 718
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c06e6be08f6d5630800000000000000
+      internalID: 3917409850378576071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer3_MidProps_2
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 670
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 351be34ac29ad8620800000000000000
+      internalID: 2778062554356691283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer3_MidProps_3
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 678
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbe7941e76a3c36f0800000000000000
+      internalID: -703623223940907329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer3_MidProps_4
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 672
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2719f17decdc17d0800000000000000
+      internalID: -2946237143829637334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer3_MidProps_5
+      rect:
+        serializedVersion: 2
+        x: 881
+        y: 656
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c40657de059d1b670800000000000000
+      internalID: 8552856108957786188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer3_MidProps_6
+      rect:
+        serializedVersion: 2
+        x: 1337
+        y: 648
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e248653a8fcccdc0800000000000000
+      internalID: -3617288208176889111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer3_MidProps_7
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 632
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c84b665df4ba2460800000000000000
+      internalID: 7217780352984238273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer3_MidProps_8
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 631
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62115df75df5381e0800000000000000
+      internalID: -2196806822649327322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer3_MidProps_9
+      rect:
+        serializedVersion: 2
+        x: 759
+        y: 618
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b39fa2c4ded5754e0800000000000000
+      internalID: -1993021036321638085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer3_MidProps_10
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 607
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5604ec9bac6c37330800000000000000
+      internalID: 3707525492259045477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer3_MidProps_11
+      rect:
+        serializedVersion: 2
+        x: 1117
+        y: 606
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84e9c3dd314fb1d50800000000000000
+      internalID: 6709224436051779144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer3_MidProps_12
+      rect:
+        serializedVersion: 2
+        x: 1097
+        y: 586
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 919e9109f9d3539f0800000000000000
+      internalID: -489417228973119207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer3_MidProps_13
+      rect:
+        serializedVersion: 2
+        x: 1292
+        y: 573
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adca5c19fd095ec90800000000000000
+      internalID: -7141142344228295462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer3_MidProps_14
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 534
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a13b8c464810fa4c0800000000000000
+      internalID: -4274195853213125862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer3_MidProps_15
+      rect:
+        serializedVersion: 2
+        x: 1192
+        y: 537
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d716b8fcba711c4d0800000000000000
+      internalID: -3116183440474807939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer3_MidProps_16
+      rect:
+        serializedVersion: 2
+        x: 1333
+        y: 545
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f82cb4dd737c3c650800000000000000
+      internalID: 6252059750470238863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer3_MidProps_17
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 527
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ce154cc339fcfe20800000000000000
+      internalID: 3385855020741500608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer3_MidProps_18
+      rect:
+        serializedVersion: 2
+        x: 1065
+        y: 523
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceb513ecea5756f30800000000000000
+      internalID: 4568186790681336812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer3_MidProps_19
+      rect:
+        serializedVersion: 2
+        x: 1255
+        y: 516
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 997d56f39a649a5c0800000000000000
+      internalID: -4203751084446591079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer3_MidProps_20
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 508
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9bfdf7e290357b70800000000000000
+      internalID: 8896070046455823259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer3_MidProps_21
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 506
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15f024ea00f78d0f0800000000000000
+      internalID: -1091983268737052847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer3_MidProps_22
+      rect:
+        serializedVersion: 2
+        x: 1327
+        y: 505
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e59c30985a9b87a0800000000000000
+      internalID: -6373831142445115935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer3_MidProps_23
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 478
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 553e367eaf25db380800000000000000
+      internalID: -8953909246565293227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer3_MidProps_24
+      rect:
+        serializedVersion: 2
+        x: 1373
+        y: 467
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 086d84ffc1cc5adf0800000000000000
+      internalID: -169504986042411392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer3_MidProps_25
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 314
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 591eaf3833ad00e30800000000000000
+      internalID: 4467810745143976341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer3_MidProps_26
+      rect:
+        serializedVersion: 2
+        x: 877
+        y: 419
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8522af8ff7a025c00800000000000000
+      internalID: 887783621299675736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer3_MidProps_27
+      rect:
+        serializedVersion: 2
+        x: 1144
+        y: 314
+        width: 129
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfa36ae80e59b5f30800000000000000
+      internalID: 4565407438968601339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer3_MidProps_28
+      rect:
+        serializedVersion: 2
+        x: 886
+        y: 375
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15724fda6a8bc4140800000000000000
+      internalID: 4705338736717866833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer3_MidProps_29
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 390
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e100cf7d1d8c7d420800000000000000
+      internalID: 2654811308955533342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer3_MidProps_30
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 333
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c7729eb1a69f9aa0800000000000000
+      internalID: -6152032944533637177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer3_MidProps_31
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 277
+        width: 32
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4b934781056313e0800000000000000
+      internalID: -2084211145303680179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer3_MidProps_32
+      rect:
+        serializedVersion: 2
+        x: 761
+        y: 307
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81cb12fa801b63600800000000000000
+      internalID: 447739863826021400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer3_MidProps_33
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 305
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f693062bbd247790800000000000000
+      internalID: -7533345994864093456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer3_MidProps_34
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 287
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8b1f4e4d8adc4540800000000000000
+      internalID: 4993606387286088587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer3_MidProps_35
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 282
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8462b5bb1e24604a0800000000000000
+      internalID: -6627536264350718392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer3_MidProps_36
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 282
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3eb2bca49f55c340800000000000000
+      internalID: 4883414463110364732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer3_MidProps_37
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 276
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0ae590dc49518700800000000000000
+      internalID: 540811616713042442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer3_MidProps_38
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 240
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99a55f0db6ccb8da0800000000000000
+      internalID: -5941430519945930087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer3_MidProps_39
+      rect:
+        serializedVersion: 2
+        x: 931
+        y: 244
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f1c4bd205ef53650800000000000000
+      internalID: 6212150881345126897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer3_MidProps_40
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 185
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d414ce7a17999d90800000000000000
+      internalID: -7090469998266411818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer3_MidProps_41
+      rect:
+        serializedVersion: 2
+        x: 993
+        y: 188
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3d2566478b5fdbe0800000000000000
+      internalID: -1450339918430261955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Layer3_MidProps_0: -3855283822734163902
+      Layer3_MidProps_1: 3917409850378576071
+      Layer3_MidProps_10: 3707525492259045477
+      Layer3_MidProps_11: 6709224436051779144
+      Layer3_MidProps_12: -489417228973119207
+      Layer3_MidProps_13: -7141142344228295462
+      Layer3_MidProps_14: -4274195853213125862
+      Layer3_MidProps_15: -3116183440474807939
+      Layer3_MidProps_16: 6252059750470238863
+      Layer3_MidProps_17: 3385855020741500608
+      Layer3_MidProps_18: 4568186790681336812
+      Layer3_MidProps_19: -4203751084446591079
+      Layer3_MidProps_2: 2778062554356691283
+      Layer3_MidProps_20: 8896070046455823259
+      Layer3_MidProps_21: -1091983268737052847
+      Layer3_MidProps_22: -6373831142445115935
+      Layer3_MidProps_23: -8953909246565293227
+      Layer3_MidProps_24: -169504986042411392
+      Layer3_MidProps_25: 4467810745143976341
+      Layer3_MidProps_26: 887783621299675736
+      Layer3_MidProps_27: 4565407438968601339
+      Layer3_MidProps_28: 4705338736717866833
+      Layer3_MidProps_29: 2654811308955533342
+      Layer3_MidProps_3: -703623223940907329
+      Layer3_MidProps_30: -6152032944533637177
+      Layer3_MidProps_31: -2084211145303680179
+      Layer3_MidProps_32: 447739863826021400
+      Layer3_MidProps_33: -7533345994864093456
+      Layer3_MidProps_34: 4993606387286088587
+      Layer3_MidProps_35: -6627536264350718392
+      Layer3_MidProps_36: 4883414463110364732
+      Layer3_MidProps_37: 540811616713042442
+      Layer3_MidProps_38: -5941430519945930087
+      Layer3_MidProps_39: 6212150881345126897
+      Layer3_MidProps_4: -2946237143829637334
+      Layer3_MidProps_40: -7090469998266411818
+      Layer3_MidProps_41: -1450339918430261955
+      Layer3_MidProps_5: 8552856108957786188
+      Layer3_MidProps_6: -3617288208176889111
+      Layer3_MidProps_7: 7217780352984238273
+      Layer3_MidProps_8: -2196806822649327322
+      Layer3_MidProps_9: -1993021036321638085
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

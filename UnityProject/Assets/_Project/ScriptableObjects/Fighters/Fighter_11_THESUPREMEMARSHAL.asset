@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1f05e94934e764745af823296c7ef888, type: 3}
+  m_Name: Fighter_11_THESUPREMEMARSHAL
+  m_EditorClassIdentifier: Fighter.Game25D::Fighter.Characters.FighterDataSO
+  CharacterId: 11
+  DisplayName: THE SUPREME MARSHAL
+  ArchetypeTitle: HEAVY ARTILLERY / ZONER
+  SatiricalTagline: Armored Red Button rushes, Ballistic shockwaves & Orbital Missile Salvo.
+  PropKind: 4
+  Stats:
+    Power: 10
+    Speed: 5
+    Range: 10
+    Defense: 9
+    Chaos: 10
+  PrimaryOutfitColor: {r: 0.14, g: 0.14, b: 0.16, a: 1}
+  SecondaryOutfitColor: {r: 0.92, g: 0.14, b: 0.18, a: 1}
+  AccentMetalColor: {r: 1, g: 0.8, b: 0.18, a: 1}
+  RimGlowColor: {r: 1, g: 0.24, b: 0.26, a: 1}
+  SkinColor: {r: 0.94, g: 0.78, b: 0.64, a: 1}
+  HairColor: {r: 0.08, g: 0.08, b: 0.1, a: 1}
+  BodyScale: 1.04
+  ShoulderWidth: 1.2
+  PortraitSprite: {fileID: 0}
+  Assists:
+  - {fileID: 11400000, guid: 111b492b5e93a014696b7ed02b805ab3, type: 2}
+  - {fileID: 11400000, guid: 7ad2653766d7790499efb828e18aca1e, type: 2}
+  - {fileID: 11400000, guid: d0b317ca10dd176438a7c501e4438dfe, type: 2}
+  WinQuotes:
+  - "\"Maximum launch trajectory \u2014 whole screen covered in fireworks!\""
+  - '"Nobody out-zones the Orbital Missile Salvo!"'

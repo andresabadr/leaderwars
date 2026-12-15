@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 383d764544e757f439340e5e7c2d78bf, type: 3}
+  m_Name: Fighter_TheDon
+  m_EditorClassIdentifier: Fighter.Data::Fighter.Data.FighterDefinitionSO
+  CharacterId: 0
+  DisplayName: THE DON
+  Subtitle: Zoner / Powerhouse Bruiser
+  MaxHealth: 1050000
+  HasAirDash: 0
+  SelectPortraitHD: {fileID: 21300000, guid: 9e612e33b5a64b1418c36b70069c782f, type: 3}
+  HudPortraitNormal: {fileID: 21300000, guid: 9e612e33b5a64b1418c36b70069c782f, type: 3}
+  HudPortraitHit: {fileID: 21300000, guid: 9e612e33b5a64b1418c36b70069c782f, type: 3}
+  VsSplashArt: {fileID: 21300000, guid: 9e612e33b5a64b1418c36b70069c782f, type: 3}
+  PaletteAccents:
+  - {r: 1, g: 1, b: 1, a: 1}
+  - {r: 1, g: 0.9, b: 0.72, a: 1}
+  - {r: 0.76, g: 0.88, b: 1, a: 1}
+  - {r: 1, g: 0.78, b: 0.78, a: 1}
+  - {r: 0.84, g: 0.8, b: 1, a: 1}
+  - {r: 0.8, g: 1, b: 0.88, a: 1}
+  Assists:
+  - SlotType: 0
+    AssistName: Alpha Assist
+    Move: {fileID: 11400000, guid: 60594e759c9a80c409b736e75dfbb0d9, type: 2}
+  - SlotType: 1
+    AssistName: Beta Assist
+    Move: {fileID: 11400000, guid: 7ae3b8ec7df945b469a05cb1b26f07a1, type: 2}
+  - SlotType: 2
+    AssistName: Gamma Assist
+    Move: {fileID: 11400000, guid: 7a774f1771ab1c64c8421fc60442d457, type: 2}
+  Moves:
+  - {fileID: 11400000, guid: d22738ccb24bddc4da54a0f1c6e0f40d, type: 2}
+  - {fileID: 11400000, guid: 904f21672c6a9374e915eec1c09945b7, type: 2}
+  - {fileID: 11400000, guid: c406ca92ddaa2b04c83bb3dd72393c8f, type: 2}
+  - {fileID: 11400000, guid: 31ac4c2c3045f324db81e4b63c3eea02, type: 2}
+  - {fileID: 11400000, guid: 787298b3b0f3dac4da9c226b5816ad69, type: 2}
+  - {fileID: 11400000, guid: 9b12f86be667e2040be1515e98685ba2, type: 2}
+  - {fileID: 11400000, guid: c2f6d7c18e8f64647934bb68e44dea59, type: 2}
+  - {fileID: 11400000, guid: c76332918a406574196868fa7c1e146f, type: 2}
+  - {fileID: 11400000, guid: 784f880b28e20a843850dba14bd67c2b, type: 2}
+  - {fileID: 11400000, guid: a252f6336c4df744f8a2f1253df8da2d, type: 2}
+  - {fileID: 11400000, guid: e3208bb010158824198ad16b7ac90e02, type: 2}
+  - {fileID: 11400000, guid: 60594e759c9a80c409b736e75dfbb0d9, type: 2}
+  - {fileID: 11400000, guid: 7ae3b8ec7df945b469a05cb1b26f07a1, type: 2}
+  - {fileID: 11400000, guid: 7a774f1771ab1c64c8421fc60442d457, type: 2}
+  - {fileID: 11400000, guid: 7e22cabf99495f444afb4ecdd21db392, type: 2}
+  - {fileID: 11400000, guid: a1e701fd6cd68b143bff26ee7559e2d5, type: 2}
+  - {fileID: 11400000, guid: 581666ddfb00e64409351c3b296429ac, type: 2}

@@ -1,0 +1,12 @@
+{
+  "name": "clash-of-powers-signaling-server",
+  "version": "1.0.0",
+  "description": "Lightweight WebRTC Signaling & Room-Code Matchmaking Relay for Steam <-> Browser Rollback Crossplay",
+  "main": "signaling-server.js",
+  "scripts": {
+    "start": "node signaling-server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}

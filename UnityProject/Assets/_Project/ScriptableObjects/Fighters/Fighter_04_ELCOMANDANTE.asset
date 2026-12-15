@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1f05e94934e764745af823296c7ef888, type: 3}
+  m_Name: Fighter_04_ELCOMANDANTE
+  m_EditorClassIdentifier: Fighter.Game25D::Fighter.Characters.FighterDataSO
+  CharacterId: 4
+  DisplayName: EL COMANDANTE
+  ArchetypeTitle: HEAVY GRAPPLER / POWERHOUSE
+  SatiricalTagline: Armored double-fist lariats, crimson seismic shockwaves & Earthquake Slam.
+  PropKind: 1
+  Stats:
+    Power: 10
+    Speed: 5
+    Range: 7
+    Defense: 10
+    Chaos: 9
+  PrimaryOutfitColor: {r: 0.82, g: 0.14, b: 0.18, a: 1}
+  SecondaryOutfitColor: {r: 0.98, g: 0.82, b: 0.16, a: 1}
+  AccentMetalColor: {r: 0.14, g: 0.36, b: 0.84, a: 1}
+  RimGlowColor: {r: 1, g: 0.56, b: 0.18, a: 1}
+  SkinColor: {r: 0.86, g: 0.65, b: 0.5, a: 1}
+  HairColor: {r: 0.12, g: 0.1, b: 0.1, a: 1}
+  BodyScale: 1.09
+  ShoulderWidth: 1.22
+  PortraitSprite: {fileID: 0}
+  Assists:
+  - {fileID: 11400000, guid: c17f8f3e1f16d70459b3332f7d27a23c, type: 2}
+  - {fileID: 11400000, guid: df87903cd27164b458bc15f24ba6e018, type: 2}
+  - {fileID: 11400000, guid: aa4fa3b8c9da1dc44908210f5a80b302, type: 2}
+  WinQuotes:
+  - '"Feel the seismic power of a true heavyweight anchor!"'
+  - '"No defense survives that double lariat!"'

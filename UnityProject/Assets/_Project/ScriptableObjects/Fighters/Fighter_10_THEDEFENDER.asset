@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1f05e94934e764745af823296c7ef888, type: 3}
+  m_Name: Fighter_10_THEDEFENDER
+  m_EditorClassIdentifier: Fighter.Game25D::Fighter.Characters.FighterDataSO
+  CharacterId: 10
+  DisplayName: THE DEFENDER
+  ArchetypeTitle: RESILIENT BRAWLER / COUNTER
+  SatiricalTagline: Unbreakable stamina, radiant blue-gold shield counters & Aegis Counterstorm.
+  PropKind: 1
+  Stats:
+    Power: 8
+    Speed: 8
+    Range: 7
+    Defense: 10
+    Chaos: 7
+  PrimaryOutfitColor: {r: 0.3, g: 0.36, b: 0.2, a: 1}
+  SecondaryOutfitColor: {r: 0.18, g: 0.56, b: 0.98, a: 1}
+  AccentMetalColor: {r: 1, g: 0.84, b: 0.18, a: 1}
+  RimGlowColor: {r: 0.28, g: 0.72, b: 1, a: 1}
+  SkinColor: {r: 0.92, g: 0.74, b: 0.6, a: 1}
+  HairColor: {r: 0.18, g: 0.14, b: 0.1, a: 1}
+  BodyScale: 1
+  ShoulderWidth: 1.04
+  PortraitSprite: {fileID: 0}
+  Assists:
+  - {fileID: 11400000, guid: 333878c183a466d4cad7d85bc2bbc448, type: 2}
+  - {fileID: 11400000, guid: e9dc5a1abe7a98a45938b677440e7bd9, type: 2}
+  - {fileID: 11400000, guid: f68eb0fbc095ced47b1132a36b0496d3, type: 2}
+  WinQuotes:
+  - "\"Standing strong on every single frame \u2014 never back down!\""
+  - '"Solid defense turns every clash into a comeback!"'

@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1f05e94934e764745af823296c7ef888, type: 3}
+  m_Name: Fighter_12_THEJADEDRAGON
+  m_EditorClassIdentifier: Fighter.Game25D::Fighter.Characters.FighterDataSO
+  CharacterId: 12
+  DisplayName: THE JADE DRAGON
+  ArchetypeTitle: CONTROL MASTER / COUNTER
+  SatiricalTagline: Disciplined Jade Palm pokes, Great Wall counters & Golden Dragon Ascension.
+  PropKind: 0
+  Stats:
+    Power: 9
+    Speed: 7
+    Range: 9
+    Defense: 10
+    Chaos: 7
+  PrimaryOutfitColor: {r: 0.14, g: 0.16, b: 0.2, a: 1}
+  SecondaryOutfitColor: {r: 0.14, g: 0.84, b: 0.58, a: 1}
+  AccentMetalColor: {r: 1, g: 0.82, b: 0.2, a: 1}
+  RimGlowColor: {r: 0.18, g: 0.94, b: 0.66, a: 1}
+  SkinColor: {r: 0.93, g: 0.77, b: 0.62, a: 1}
+  HairColor: {r: 0.1, g: 0.1, b: 0.12, a: 1}
+  BodyScale: 1.04
+  ShoulderWidth: 1.06
+  PortraitSprite: {fileID: 0}
+  Assists:
+  - {fileID: 11400000, guid: ac42cbd077db32943b5867063526e52a, type: 2}
+  - {fileID: 11400000, guid: 86f0bd48d89e6ee4a95e131421ef1dff, type: 2}
+  - {fileID: 11400000, guid: 3564e1d763a4f494ab2d0358b13bca00, type: 2}
+  WinQuotes:
+  - '"Patience, balance, and an impenetrable Great Wall defense."'
+  - '"A five-year combo plan executed to perfection."'

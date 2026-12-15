@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1798ca318012d0d44834e1e1eae28f18, type: 3}
+  m_Name: Assist_KINGCHARLES_Gamma
+  m_EditorClassIdentifier: Fighter.Game25D::Fighter.Characters.AssistDataSO
+  SlotType: 2
+  AssistName: Cavalry Lunge (Extension)
+  CategoryTag: LOCKDOWN
+  SimMove: 14
+  CooldownSeconds: 3.5

@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1f05e94934e764745af823296c7ef888, type: 3}
+  m_Name: Fighter_07_LADOCTORA
+  m_EditorClassIdentifier: Fighter.Game25D::Fighter.Characters.FighterDataSO
+  CharacterId: 7
+  DisplayName: LA DOCTORA
+  ArchetypeTitle: TECHNICAL MID-RANGE / ENERGY
+  SatiricalTagline: Solar spinning kicks, crimson-emerald scientific waves & Supernova Equation.
+  PropKind: 3
+  Stats:
+    Power: 7
+    Speed: 9
+    Range: 8
+    Defense: 7
+    Chaos: 8
+  PrimaryOutfitColor: {r: 0.56, g: 0.12, b: 0.22, a: 1}
+  SecondaryOutfitColor: {r: 0.14, g: 0.86, b: 0.56, a: 1}
+  AccentMetalColor: {r: 0.96, g: 0.78, b: 0.24, a: 1}
+  RimGlowColor: {r: 0.94, g: 0.26, b: 0.44, a: 1}
+  SkinColor: {r: 0.88, g: 0.68, b: 0.54, a: 1}
+  HairColor: {r: 0.12, g: 0.1, b: 0.1, a: 1}
+  BodyScale: 0.96
+  ShoulderWidth: 0.88
+  PortraitSprite: {fileID: 0}
+  Assists:
+  - {fileID: 11400000, guid: 46c76fcc9e08312408b058ce88c1f713, type: 2}
+  - {fileID: 11400000, guid: fe42b59ef75557746b1c20eca6f452b4, type: 2}
+  - {fileID: 11400000, guid: fc76ac2f0f36d894a86c5f934e5d95d3, type: 2}
+  WinQuotes:
+  - '"Calculated spacing, clean frame advantage, flawless result!"'
+  - '"Science and timing beat raw button mashing."'

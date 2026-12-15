@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1f05e94934e764745af823296c7ef888, type: 3}
+  m_Name: Fighter_02_THEROCKETTYCOON
+  m_EditorClassIdentifier: Fighter.Game25D::Fighter.Characters.FighterDataSO
+  CharacterId: 2
+  DisplayName: THE ROCKET TYCOON
+  ArchetypeTitle: SETPLAY / DRONE ZONER
+  SatiricalTagline: Starlink plasma beams, orbiting helper drone & Mars Drop Protocol.
+  PropKind: 2
+  Stats:
+    Power: 7
+    Speed: 8
+    Range: 10
+    Defense: 6
+    Chaos: 9
+  PrimaryOutfitColor: {r: 0.12, g: 0.14, b: 0.2, a: 1}
+  SecondaryOutfitColor: {r: 0.14, g: 0.74, b: 0.96, a: 1}
+  AccentMetalColor: {r: 0.86, g: 0.9, b: 0.96, a: 1}
+  RimGlowColor: {r: 0.2, g: 0.92, b: 1, a: 1}
+  SkinColor: {r: 0.94, g: 0.77, b: 0.66, a: 1}
+  HairColor: {r: 0.28, g: 0.22, b: 0.18, a: 1}
+  BodyScale: 1.01
+  ShoulderWidth: 0.96
+  PortraitSprite: {fileID: 0}
+  Assists:
+  - {fileID: 11400000, guid: df67413f3e684da45a0232cb1adecb0e, type: 2}
+  - {fileID: 11400000, guid: 98169b0849139914184bdddcb229aa72, type: 2}
+  - {fileID: 11400000, guid: 4cb88b07150029a41ace308a153eabec, type: 2}
+  WinQuotes:
+  - '"Launch trajectory optimal. Sending your whole squad to Mars!"'
+  - '"First principles engineering always beats button mashing."'

@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1f05e94934e764745af823296c7ef888, type: 3}
+  m_Name: Fighter_07_KINGCHARLES
+  m_EditorClassIdentifier: Fighter.Game25D::Fighter.Characters.FighterDataSO
+  CharacterId: 7
+  DisplayName: KING CHARLES
+  ArchetypeTitle: ROYAL SCEPTER / FOOTSIES MASTER
+  SatiricalTagline: Sweeping crimson-gold scepter slashes, Coronation Upper & Imperial Coronation.
+  PropKind: 4
+  Stats:
+    Power: 8
+    Speed: 7
+    Range: 10
+    Defense: 8
+    Chaos: 7
+  PrimaryOutfitColor: {r: 0.76, g: 0.12, b: 0.18, a: 1}
+  SecondaryOutfitColor: {r: 1, g: 0.8, b: 0.18, a: 1}
+  AccentMetalColor: {r: 0.16, g: 0.36, b: 0.78, a: 1}
+  RimGlowColor: {r: 1, g: 0.74, b: 0.22, a: 1}
+  SkinColor: {r: 0.94, g: 0.76, b: 0.66, a: 1}
+  HairColor: {r: 0.86, g: 0.86, b: 0.9, a: 1}
+  BodyScale: 1.03
+  ShoulderWidth: 0.98
+  PortraitSprite: {fileID: 0}
+  Assists:
+  - {fileID: 11400000, guid: 1fcd07e483142c844bcba239d8be1674, type: 2}
+  - {fileID: 11400000, guid: 75d8dbef72162a4448a002c42f8d5ae5, type: 2}
+  - {fileID: 11400000, guid: 343a9862c4c36844cb583d2ee70571ae, type: 2}
+  WinQuotes:
+  - '"By Royal Decree, superior neutral spacing always triumphs!"'
+  - "\"Mind the golden scepter \u2014 magnificent reach, wouldn't you say?\""

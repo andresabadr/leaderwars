@@ -1,0 +1,5 @@
+# Deploy ONLY the prebuilt WebGL dist/ & vercel.json to Vercel
+*
+!dist
+!dist/**
+!vercel.json

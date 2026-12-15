@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1f05e94934e764745af823296c7ef888, type: 3}
+  m_Name: Fighter_02_THEIRONHAWK
+  m_EditorClassIdentifier: Fighter.Game25D::Fighter.Characters.FighterDataSO
+  CharacterId: 2
+  DisplayName: THE IRON HAWK
+  ArchetypeTitle: TACTICAL ZONER / COUNTER
+  SatiricalTagline: Cyan holographic intercept waves, Sky Shield anti-air & Iron Dome Overdrive.
+  PropKind: 0
+  Stats:
+    Power: 8
+    Speed: 7
+    Range: 9
+    Defense: 9
+    Chaos: 7
+  PrimaryOutfitColor: {r: 0.1, g: 0.16, b: 0.3, a: 1}
+  SecondaryOutfitColor: {r: 0.24, g: 0.78, b: 1, a: 1}
+  AccentMetalColor: {r: 0.88, g: 0.92, b: 0.98, a: 1}
+  RimGlowColor: {r: 0.26, g: 0.86, b: 1, a: 1}
+  SkinColor: {r: 0.93, g: 0.75, b: 0.62, a: 1}
+  HairColor: {r: 0.84, g: 0.86, b: 0.9, a: 1}
+  BodyScale: 1.02
+  ShoulderWidth: 1.02
+  PortraitSprite: {fileID: 0}
+  Assists:
+  - {fileID: 11400000, guid: 518768992a632fe4ab45d10c32d4d966, type: 2}
+  - {fileID: 11400000, guid: 29c0b474d193fa44c9e7e9a076447fc0, type: 2}
+  - {fileID: 11400000, guid: c876bc9e1528b9c4ca7528b271577ebb, type: 2}
+  WinQuotes:
+  - '"Every approach intercepted with zero wasted frames."'
+  - '"Tactical defense wins the 3v3 long game."'

@@ -1,0 +1,16 @@
+{
+  "name": "Fighter.Data",
+  "rootNamespace": "Fighter.Data",
+  "references": [
+    "Fighter.Simulation"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

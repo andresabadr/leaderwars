@@ -1,0 +1,27 @@
+{
+  "name": "Fighter.Tests.EditMode",
+  "rootNamespace": "Fighter.Tests.EditMode",
+  "references": [
+    "UnityEngine.TestRunner",
+    "UnityEditor.TestRunner",
+    "Fighter.Simulation",
+    "Fighter.Netcode",
+    "Fighter.Presentation",
+    "Fighter.Game25D"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": true,
+  "precompiledReferences": [
+    "nunit.framework.dll"
+  ],
+  "autoReferenced": false,
+  "defineConstraints": [
+    "UNITY_INCLUDE_TESTS"
+  ],
+  "versionDefines": [],
+  "noEngineReferences": false
+}
