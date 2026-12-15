@@ -74,7 +74,7 @@ INDEX_HTML = """<!DOCTYPE html>
   </head>
   <body>
     <div id="stage-wrap">
-      <canvas id="unity-canvas" tabindex="-1"></canvas>
+      <canvas id="unity-canvas" width="1280" height="720" tabindex="-1"></canvas>
       <div id="loading-overlay">
         <div id="loading-title">LEADER WORLD WARS</div>
         <div id="loading-sub">3v3 HYPER EDITION  •  13 WORLD LEADERS  •  HD-2D</div>
@@ -110,9 +110,9 @@ INDEX_HTML = """<!DOCTYPE html>
       const buildUrl = "Build";
       const config = {
         arguments: [],
-        dataUrl: buildUrl + "/WebGL_Browser.data.unityweb",
-        frameworkUrl: buildUrl + "/WebGL_Browser.framework.js.unityweb",
-        codeUrl: buildUrl + "/WebGL_Browser.wasm.unityweb",
+        dataUrl: buildUrl + "/__DATA_FILE__",
+        frameworkUrl: buildUrl + "/__FRAMEWORK_FILE__",
+        codeUrl: buildUrl + "/__WASM_FILE__",
         streamingAssetsUrl: "StreamingAssets",
         companyName: "GlobalClashStudios",
         productName: "LeaderWorldWars",
@@ -121,7 +121,7 @@ INDEX_HTML = """<!DOCTYPE html>
       };
 
       const script = document.createElement("script");
-      script.src = buildUrl + "/WebGL_Browser.loader.js";
+      script.src = buildUrl + "/__LOADER_FILE__";
       script.onload = () => {
         createUnityInstance(canvas, config, (progress) => {
           const pct = Math.round(progress * 100);
@@ -154,10 +154,25 @@ def main() -> None:
     if DIST_DIR.exists():
         shutil.rmtree(DIST_DIR)
     shutil.copytree(SRC_DIR, DIST_DIR)
-    (DIST_DIR / "index.html").write_text(INDEX_HTML, encoding="utf-8")
+
+    build_dir = DIST_DIR / "Build"
+    files = [f.name for f in build_dir.iterdir() if f.is_file()]
+    loader = next(n for n in files if n.endswith(".loader.js"))
+    data = next(n for n in files if ".data" in n)
+    framework = next(n for n in files if ".framework.js" in n)
+    wasm = next(n for n in files if ".wasm" in n)
+
+    html = (
+        INDEX_HTML
+        .replace("__LOADER_FILE__", loader)
+        .replace("__DATA_FILE__", data)
+        .replace("__FRAMEWORK_FILE__", framework)
+        .replace("__WASM_FILE__", wasm)
+    )
+    (DIST_DIR / "index.html").write_text(html, encoding="utf-8")
 
     total_mb = sum(f.stat().st_size for f in DIST_DIR.rglob("*") if f.is_file()) / (1024 * 1024)
-    print(f"Synced WebGL dist -> {DIST_DIR} ({total_mb:.2f} MB)")
+    print(f"Synced WebGL dist -> {DIST_DIR} ({total_mb:.2f} MB) [{data}, {wasm}, {framework}]")
 
 
 if __name__ == "__main__":

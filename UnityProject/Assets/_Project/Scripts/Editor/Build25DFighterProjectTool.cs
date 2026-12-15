@@ -1,5 +1,6 @@
 using System.IO;
 using UnityEditor;
+using UnityEditor.Build;
 using UnityEditor.Build.Reporting;
 using UnityEditor.SceneManagement;
 using UnityEngine;
@@ -29,6 +30,7 @@ namespace Fighter.Editor
         {
             EnsureFolders();
             ConfigureUpgradedHD2DSprites();
+            ConfigureFlowMusicAudioImporters();
             ConfigureUrp3DRendererAndPostProcess(out VolumeProfile postProfile);
             var catalog = CreateHD2DAssetCatalog();
             CreateSixFightersAndAssistsSO();
@@ -53,10 +55,22 @@ namespace Fighter.Editor
                     var imp = AssetImporter.GetAtPath(path) as TextureImporter;
                     if (imp == null) continue;
                     bool isFighter = path.Contains("/Sprites/");
+                    bool isPortrait = path.Contains("/Portraits/");
+                    bool isStage = path.Contains("/Stages/");
                     float targetPpu = isFighter ? 102f : 100f;
                     int targetMax = isFighter ? 512 : 2048;
 
-                    bool dirty = imp.textureType != TextureImporterType.Sprite
+                    int webMax = isFighter ? 256 : (isPortrait ? 512 : (isStage ? 1024 : 1024));
+                    int webQual = isFighter ? 65 : (isPortrait ? 75 : 70);
+                    var curWeb = imp.GetPlatformTextureSettings("WebGL");
+                    bool webDirty = !curWeb.overridden
+                                    || curWeb.maxTextureSize != webMax
+                                    || curWeb.textureCompression != TextureImporterCompression.Compressed
+                                    || !curWeb.crunchedCompression
+                                    || curWeb.compressionQuality != webQual;
+
+                    bool dirty = webDirty
+                                 || imp.textureType != TextureImporterType.Sprite
                                  || imp.spriteImportMode != SpriteImportMode.Single
                                  || !Mathf.Approximately(imp.spritePixelsPerUnit, targetPpu)
                                  || imp.mipmapEnabled
@@ -88,6 +102,58 @@ namespace Fighter.Editor
                         ts.spritePivot = new Vector2(0.5f, 0.0625f); // Exact foot baseline (y=480 of 512px)
                         imp.SetTextureSettings(ts);
                     }
+
+                    // WebGL-only compressed platform override: cuts browser WASM heap & download size ~8x while keeping Desktop HD!
+                    imp.SetPlatformTextureSettings(new TextureImporterPlatformSettings
+                    {
+                        name = "WebGL",
+                        overridden = true,
+                        maxTextureSize = webMax,
+                        textureCompression = TextureImporterCompression.Compressed,
+                        crunchedCompression = true,
+                        compressionQuality = webQual
+                    });
+                    imp.SaveAndReimport();
+                }
+            }
+            finally
+            {
+                AssetDatabase.StopAssetEditing();
+            }
+        }
+
+        private static void ConfigureFlowMusicAudioImporters()
+        {
+            string[] guids = AssetDatabase.FindAssets("t:AudioClip", new[] { "Assets/_Project/Audio" });
+            AssetDatabase.StartAssetEditing();
+            try
+            {
+                foreach (string guid in guids)
+                {
+                    string path = AssetDatabase.GUIDToAssetPath(guid);
+                    var imp = AssetImporter.GetAtPath(path) as AudioImporter;
+                    if (imp == null) continue;
+                    bool isMusic = path.Contains("/Music/");
+
+                    var webSample = new AudioImporterSampleSettings
+                    {
+                        loadType = isMusic ? AudioClipLoadType.CompressedInMemory : AudioClipLoadType.DecompressOnLoad,
+                        compressionFormat = AudioCompressionFormat.Vorbis,
+                        quality = isMusic ? 0.45f : 0.55f,
+                        sampleRateSetting = AudioSampleRateSetting.OverrideSampleRate,
+                        sampleRateOverride = 22050,
+                        preloadAudioData = !isMusic
+                    };
+                    var curWeb = imp.GetOverrideSampleSettings("WebGL");
+                    bool dirty = !imp.ContainsSampleSettingsOverride("WebGL")
+                                 || curWeb.loadType != webSample.loadType
+                                 || curWeb.sampleRateOverride != webSample.sampleRateOverride
+                                 || curWeb.preloadAudioData != webSample.preloadAudioData
+                                 || Mathf.Abs(curWeb.quality - webSample.quality) > 0.02f;
+                    if (!dirty) continue;
+
+                    imp.forceToMono = !isMusic;
+                    imp.SetOverrideSampleSettings("WebGL", webSample);
                     imp.SaveAndReimport();
                 }
             }
@@ -626,10 +692,21 @@ namespace Fighter.Editor
         [MenuItem("ClashOfPowers/2.5D Upgrade/Build WebGL (Browser) - 4 Scenes HD-2D")]
         public static void BuildWebGLBrowser4Scenes()
         {
+            ConfigureUpgradedHD2DSprites();
+            ConfigureFlowMusicAudioImporters();
             RegisterBuildSettings();
+
+            // Native Brotli streaming (no JS fallback RAM spike) + generous initial WASM heap + minimal stripping
             PlayerSettings.WebGL.compressionFormat = WebGLCompressionFormat.Brotli;
-            PlayerSettings.WebGL.decompressionFallback = true;
+            PlayerSettings.WebGL.decompressionFallback = false;
+            PlayerSettings.WebGL.initialMemorySize = 128;
+            PlayerSettings.WebGL.maximumMemorySize = 2048;
+            PlayerSettings.WebGL.memoryGrowthMode = WebGLMemoryGrowthMode.Geometric;
+            PlayerSettings.WebGL.exceptionSupport = WebGLExceptionSupport.ExplicitlyThrownExceptionsOnly;
+            PlayerSettings.SetManagedStrippingLevel(NamedBuildTarget.WebGL, ManagedStrippingLevel.Minimal);
+
             string outDir = Path.GetFullPath(Path.Combine(Application.dataPath, "..", "..", "Builds", "WebGL_Browser"));
+            if (Directory.Exists(outDir)) Directory.Delete(outDir, true);
             Directory.CreateDirectory(outDir);
             var opts = new BuildPlayerOptions
             {
