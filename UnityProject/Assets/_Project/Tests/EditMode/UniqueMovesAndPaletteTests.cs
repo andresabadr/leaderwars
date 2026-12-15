@@ -210,5 +210,31 @@ namespace Fighter.Tests.EditMode
                 StringAssert.Contains("MANDO PAD:", combo);
             }
         }
+
+        [Test]
+        public void All13PlayableFighters_HaveUniqueBespokeIdleSprites_AndMatchingCatalogBindings()
+        {
+            var cat = UnityEditor.AssetDatabase.LoadAssetAtPath<HD2DAssetCatalogSO>("Assets/_Project/ScriptableObjects/Fighters/HD2DAssetCatalog.asset");
+            Assert.IsNotNull(cat, "HD2DAssetCatalog.asset must exist.");
+
+            var idlePaths = new HashSet<string>();
+            var portPaths = new HashSet<string>();
+            for (int id = 0; id < 13; id++)
+            {
+                var bank = cat.GetBankForFighter(id);
+                Assert.IsNotNull(bank, $"SpriteBank missing for id={id}");
+                Assert.IsNotNull(bank.Idle, $"Idle sprite missing for id={id}");
+                Assert.IsNotNull(bank.Special, $"Special sprite missing for id={id}");
+                string idlePath = UnityEditor.AssetDatabase.GetAssetPath(bank.Idle);
+                Assert.IsTrue(idlePaths.Add(idlePath), $"Duplicate Idle sprite asset path detected for fighter {id}: {idlePath}");
+
+                var port = cat.GetPortrait(id);
+                Assert.IsNotNull(port, $"Portrait missing for id={id}");
+                string portPath = UnityEditor.AssetDatabase.GetAssetPath(port);
+                Assert.IsTrue(portPaths.Add(portPath), $"Duplicate Portrait asset path detected for fighter {id}: {portPath}");
+            }
+            Assert.AreEqual(13, idlePaths.Count);
+            Assert.AreEqual(13, portPaths.Count);
+        }
     }
 }

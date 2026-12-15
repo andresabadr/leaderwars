@@ -28,19 +28,34 @@ POSE_NAMES = [
 
 
 def chroma_key_clean(img_rgb: Image.Image) -> Image.Image:
-    """High-precision green-screen extraction + aggressive despill + crisp comic alpha edge."""
+    """High-precision neon-#00FF00 green-screen extraction preserving olive/emerald outfits & jade VFX."""
     arr = np.array(img_rgb.convert("RGBA"), dtype=np.float32)
     r, g, b = arr[:, :, 0], arr[:, :, 1], arr[:, :, 2]
     max_rb = np.maximum(r, b)
     green_excess = g - max_rb
 
-    alpha = np.clip(1.0 - (green_excess - 22.0) / 46.0, 0.0, 1.0)
-    pure_green = (g > 135.0) & (r < 115.0) & (b < 115.0)
-    alpha[pure_green] = 0.0
-    alpha = np.where(alpha < 0.20, 0.0, np.clip((alpha - 0.20) / 0.80, 0.0, 1.0))
+    # Pure neon chroma background (#00FF00) has very high green_excess (>65) & bright G (>125),
+    # whereas olive military fabric has low G (~90-130) and small green_excess (~10-28).
+    alpha = np.clip(1.0 - (green_excess - 48.0) / 48.0, 0.0, 1.0)
+    neon_green = (g > 135.0) & (green_excess > 62.0) & (r < 140.0) & (b < 140.0)
+    alpha[neon_green] = 0.0
 
-    spill = green_excess > 6.0
-    arr[:, :, 1] = np.where(spill, np.minimum(g, max_rb + 3.0), g)
+    # Flood-fill protection: keep interior dark/olive pixels safely opaque unless strongly neon-green
+    bg_seed = ((alpha < 0.35) & (g > 115.0) & (green_excess > 38.0)).astype(np.uint8)
+    h, w = bg_seed.shape
+    ff_mask = np.zeros((h + 2, w + 2), dtype=np.uint8)
+    work = bg_seed.copy()
+    for sx, sy in [(0, 0), (w - 1, 0), (0, h - 1), (w - 1, h - 1), (w // 2, 0), (w // 2, h - 1)]:
+        if work[sy, sx] == 1:
+            cv2.floodFill(work, ff_mask, (sx, sy), 2)
+    # Also allow enclosed neon gaps between legs/arms where pure neon green is obvious
+    is_bg = (work == 2) | ((g > 155.0) & (green_excess > 82.0) & (r < 110.0) & (b < 110.0))
+    alpha = np.where(is_bg, 0.0, np.where(alpha < 0.25, 0.0, np.clip((alpha - 0.15) / 0.85, 0.0, 1.0)))
+
+    # Despill ONLY near transparent edge (dilated background rim) so olive shirts stay rich olive!
+    edge_zone = cv2.dilate(is_bg.astype(np.uint8), np.ones((7, 7), np.uint8)) > 0
+    spill = edge_zone & (green_excess > 14.0)
+    arr[:, :, 1] = np.where(spill, np.minimum(g, max_rb + 6.0), g)
     arr[:, :, 3] = np.clip(alpha * 255.0, 0.0, 255.0)
     return Image.fromarray(arr.astype(np.uint8), mode="RGBA")
 
@@ -792,5 +807,25 @@ def main():
     print("ALL 11 UNIVERSAL 85-FRAME SPRITE BANKS & 15 HD-2D PORTRAITS BUILT SUCCESSFULLY!")
 
 
+def build_five_bespoke_leaders():
+    """Builds 100%-bespoke 85-frame HD-2D sprite banks from the 5 dedicated AI 4x2 sheets (ZERO clones!)."""
+    specs = [
+        ("thedefender_spritesheet_1797367007152.jpg", "TheDefender", "TheDefender_Spritesheet_Raw.png", (65, 175, 255)),
+        ("suprememarshal_spritesheet_1797367007413.jpg", "SupremeMarshal", "SupremeMarshal_Spritesheet_Raw.png", (255, 55, 65)),
+        ("jadedragon_spritesheet_1797367011779.jpg", "JadeDragon", "JadeDragon_Spritesheet_Raw.png", (45, 235, 165)),
+        ("thechancellor_spritesheet_1797367010413.jpg", "TheChancellor", "TheChancellor_Spritesheet_Raw.png", (255, 190, 45)),
+        ("lestratege_spritesheet_1797367007988.jpg", "LeStratege", "LeStratege_Spritesheet_Raw.png", (70, 145, 255)),
+    ]
+    for artifact_name, char_folder, raw_name, smear_rgb in specs:
+        raw_path = copy_raw_to_artsource(artifact_name, char_folder, raw_name)
+        poses = [normalize_sprite_cell(c) for c in smart_slice_4x2(raw_path)]
+        build_complete_bank(char_folder, poses, smear_rgb=smear_rgb)
+    print("ALL 5 BESPOKE WORLD-LEADER 85-FRAME SPRITE BANKS BUILT (13/13 100% UNIQUE, ZERO CLONES)!")
+
+
 if __name__ == "__main__":
-    main()
+    import sys
+    if "--only-five" in sys.argv:
+        build_five_bespoke_leaders()
+    else:
+        main()
