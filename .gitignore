@@ -50,3 +50,6 @@ Thumbs.db
 Builds/
 ArtSource/
 .vercel/
+
+.vercel
+.env*
