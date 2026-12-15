@@ -53,7 +53,6 @@ namespace Fighter.UI
         private readonly int[] _team1Picked = { -1, -1, -1 };
         private readonly int[] _team2Picked = { -1, -1, -1 };
 
-        private Text _headerText;
         private Text _statusFeedbackText;
         private Text _editTeamBtnText;
         private Button _fightBtn;
@@ -182,12 +181,6 @@ namespace Fighter.UI
                 arf.aspectRatio = 16f / 9f;
             }
 
-            var s = GameSession25D.Instance;
-            var hdr = ArcadeUiKit.MakeBox(canvas.transform, "HdrBar", new Vector2(0.16f, 0.912f), new Vector2(0.84f, 0.990f), Color.white, CardDarkSprite);
-            hdr.raycastTarget = false;
-            _headerText = ArcadeUiKit.MakeText(hdr.transform, "HdrTxt", $"3v3 MARVEL-STYLE SQUAD SELECT  —  {s.Mode}", 28, TextAnchor.MiddleCenter, ArcadeUiKit.ColGold, Vector2.zero, Vector2.one);
-            _headerText.raycastTarget = false;
-
             // Left & Right HD-2D Hero Showcases (Portrait + Live 8-Frame Full-Body Idle Sprite!)
             BuildHeroShowcase(canvas.transform, 0, 0.015f, 0.295f, ArcadeUiKit.ColGold, out _p1PortraitImg, out _p1SpritePreview);
             BuildHeroShowcase(canvas.transform, 1, 0.705f, 0.985f, ArcadeUiKit.ColCyan, out _p2PortraitImg, out _p2SpritePreview);
@@ -197,7 +190,7 @@ namespace Fighter.UI
             BuildTeamPanel(canvas.transform, 1, 0.705f, 0.985f, ArcadeUiKit.ColCyan, out _p2NameText, out _p2ArchText, _p2StatBars, _p2SlotBtns, _p2SlotPorts, _p2SlotTexts);
 
             // Central 5x3 Roster Grid (13 100%-Unique World Leaders — ZERO Clones!)
-            var gridBox = ArcadeUiKit.MakeBox(canvas.transform, "GridBox", new Vector2(0.305f, 0.435f), new Vector2(0.695f, 0.895f), Color.white, PanelEsportsSprite);
+            var gridBox = ArcadeUiKit.MakeBox(canvas.transform, "GridBox", new Vector2(0.305f, 0.440f), new Vector2(0.695f, 0.972f), Color.white, PanelEsportsSprite);
             gridBox.raycastTarget = false;
             var gridLbl = ArcadeUiKit.MakeText(gridBox.transform, "GridLbl", $"CHOOSE 3 UNIQUE FIGHTERS ({ArticulatedFighterBuilder.Presets.Length} WORLD LEADERS  •  NO REPEATS)", 14, TextAnchor.MiddleCenter, Color.white, new Vector2(0.02f, 0.912f), new Vector2(0.98f, 0.985f));
             gridLbl.raycastTarget = false;
@@ -351,7 +344,7 @@ namespace Fighter.UI
 
         private void BuildHeroShowcase(Transform parent, int teamIdx, float xMin, float xMax, Color accent, out Image portImg, out Image sprImg)
         {
-            var frame = ArcadeUiKit.MakeBox(parent, $"HeroFrame_{teamIdx}", new Vector2(xMin, 0.47f), new Vector2(xMax, 0.895f), Color.white, PanelEsportsSprite);
+            var frame = ArcadeUiKit.MakeBox(parent, $"HeroFrame_{teamIdx}", new Vector2(xMin, 0.475f), new Vector2(xMax, 0.972f), Color.white, PanelEsportsSprite);
             frame.raycastTarget = false;
             portImg = ArcadeUiKit.MakeBox(frame.transform, "HDPortrait", new Vector2(0.06f, 0.06f), new Vector2(0.94f, 0.94f), new Color(1f, 1f, 1f, 0.50f));
             portImg.preserveAspect = true;
@@ -638,11 +631,7 @@ namespace Fighter.UI
         private void RefreshAll()
         {
             var s = GameSession25D.Instance;
-            string[] roleNames = { "POINT", "MID", "ANCHOR" };
             bool ready = IsTeamComplete(0) && IsTeamComplete(1);
-            _headerText.text = ready
-                ? "ALL 3v3 SQUADS LOCKED!!  —  CHOOSE STAGE & FIGHT!!"
-                : $"3v3 SQUAD SELECT  —  PICKING TEAM {_editingTeam + 1} / SLOT {_editingSlot + 1} ({roleNames[_editingSlot]})";
 
             var p1 = ArticulatedFighterBuilder.GetPreset(_p1DisplayCharId);
             var p2 = ArticulatedFighterBuilder.GetPreset(_p2DisplayCharId);

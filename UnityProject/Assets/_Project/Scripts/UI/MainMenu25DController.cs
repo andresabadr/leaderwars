@@ -50,39 +50,30 @@ namespace Fighter.UI
                 arf.aspectRatio = 16f / 9f;
             }
 
-            // Header
-            ArcadeUiKit.MakeBox(canvas.transform, "TopStrip", new Vector2(0f, 0.89f), new Vector2(1f, 1f), new Color(0.03f, 0.04f, 0.09f, 0.90f));
-            ArcadeUiKit.MakeBox(canvas.transform, "TopGoldLine", new Vector2(0f, 0.886f), new Vector2(1f, 0.891f), ArcadeUiKit.ColGold);
-            ArcadeUiKit.MakeText(canvas.transform, "TitleBrand", "CLASH OF POWERS  //  HD-2D 3v3", 40, TextAnchor.MiddleLeft, ArcadeUiKit.ColGold, new Vector2(0.03f, 0.90f), new Vector2(0.55f, 0.99f));
-            ArcadeUiKit.MakeText(canvas.transform, "RegionBadge", "60Hz DETERMINISTIC  •  SMEAR FRAMES  •  6 ARCHETYPES", 19, TextAnchor.MiddleRight, ArcadeUiKit.ColCyan, new Vector2(0.52f, 0.90f), new Vector2(0.97f, 0.99f));
-
-            // Left Skewed Spring-Physics Menu Cards
-            var b0 = ArcadeUiKit.MakeArcadeButton(canvas.transform, "BtnVersusCpu", "VERSUS 3v3  (VS CPU)", 28, ArcadeUiKit.ColCrimson, new Vector2(0.04f, 0.72f), new Vector2(0.43f, 0.83f), () => LaunchSelect(ArcadeMode25D.Versus3v3Cpu), CardGoldSprite);
-            ArcadeUiKit.MakeArcadeButton(canvas.transform, "BtnVersus2P", "VERSUS 3v3  (2P LOCAL)", 26, new Color(0.14f, 0.24f, 0.42f), new Vector2(0.04f, 0.59f), new Vector2(0.43f, 0.70f), () => LaunchSelect(ArcadeMode25D.Versus3v3Local2P), CardDarkSprite);
-            ArcadeUiKit.MakeArcadeButton(canvas.transform, "BtnArcadeTower", "ARCADE TOWER  (LADDER)", 26, new Color(0.14f, 0.24f, 0.42f), new Vector2(0.04f, 0.46f), new Vector2(0.43f, 0.57f), () => LaunchSelect(ArcadeMode25D.ArcadeTower), CardDarkSprite);
-            ArcadeUiKit.MakeArcadeButton(canvas.transform, "BtnTrainingLab", "TRAINING LAB  (HITBOXES)", 26, new Color(0.14f, 0.24f, 0.42f), new Vector2(0.04f, 0.33f), new Vector2(0.43f, 0.44f), () => LaunchSelect(ArcadeMode25D.TrainingLab), CardDarkSprite);
-            ArcadeUiKit.MakeArcadeButton(canvas.transform, "BtnOptions", "OPTIONS & CONTROLS", 26, new Color(0.14f, 0.24f, 0.42f), new Vector2(0.04f, 0.20f), new Vector2(0.43f, 0.31f), () => _optionsPopup.SetActive(true), CardDarkSprite);
+            // Left Skewed Spring-Physics Menu Cards (clean full-frame layout without top/bottom bars)
+            var b0 = ArcadeUiKit.MakeArcadeButton(canvas.transform, "BtnVersusCpu", "VERSUS 3v3  (VS CPU)", 28, ArcadeUiKit.ColCrimson, new Vector2(0.04f, 0.76f), new Vector2(0.43f, 0.88f), () => LaunchSelect(ArcadeMode25D.Versus3v3Cpu), CardGoldSprite);
+            ArcadeUiKit.MakeArcadeButton(canvas.transform, "BtnVersus2P", "VERSUS 3v3  (2P LOCAL)", 26, new Color(0.14f, 0.24f, 0.42f), new Vector2(0.04f, 0.61f), new Vector2(0.43f, 0.73f), () => LaunchSelect(ArcadeMode25D.Versus3v3Local2P), CardDarkSprite);
+            ArcadeUiKit.MakeArcadeButton(canvas.transform, "BtnArcadeTower", "ARCADE TOWER  (LADDER)", 26, new Color(0.14f, 0.24f, 0.42f), new Vector2(0.04f, 0.46f), new Vector2(0.43f, 0.58f), () => LaunchSelect(ArcadeMode25D.ArcadeTower), CardDarkSprite);
+            ArcadeUiKit.MakeArcadeButton(canvas.transform, "BtnTrainingLab", "TRAINING LAB  (HITBOXES)", 26, new Color(0.14f, 0.24f, 0.42f), new Vector2(0.04f, 0.31f), new Vector2(0.43f, 0.43f), () => LaunchSelect(ArcadeMode25D.TrainingLab), CardDarkSprite);
+            ArcadeUiKit.MakeArcadeButton(canvas.transform, "BtnOptions", "OPTIONS & CONTROLS", 26, new Color(0.14f, 0.24f, 0.42f), new Vector2(0.04f, 0.16f), new Vector2(0.43f, 0.28f), () => _optionsPopup.SetActive(true), CardDarkSprite);
 
             if (EventSystem.current != null) EventSystem.current.SetSelectedGameObject(b0.gameObject);
 
             // Right Live Animated HD-2D Illustrated Fighters (Comic Ink Outlines + Stepped Breathing!)
             if (ArtCatalog != null)
             {
-                _heroLeftImg = ArcadeUiKit.MakeBox(canvas.transform, "HeroMogul", new Vector2(0.45f, 0.12f), new Vector2(0.75f, 0.84f), Color.white, ArtCatalog.MogulBank.Idle);
+                _heroLeftImg = ArcadeUiKit.MakeBox(canvas.transform, "HeroMogul", new Vector2(0.45f, 0.14f), new Vector2(0.75f, 0.92f), Color.white, ArtCatalog.MogulBank.Idle);
                 _heroLeftImg.preserveAspect = true;
 
-                _heroRightImg = ArcadeUiKit.MakeBox(canvas.transform, "HeroBear", new Vector2(0.69f, 0.12f), new Vector2(0.98f, 0.84f), Color.white, ArtCatalog.BearBank.Idle);
+                _heroRightImg = ArcadeUiKit.MakeBox(canvas.transform, "HeroBear", new Vector2(0.69f, 0.14f), new Vector2(0.98f, 0.92f), Color.white, ArtCatalog.BearBank.Idle);
                 _heroRightImg.preserveAspect = true;
                 _heroRightImg.rectTransform.localScale = new Vector3(-1f, 1f, 1f); // Facing The Mogul!
             }
 
-            ArcadeUiKit.MakeText(canvas.transform, "LblMogul", "THE MOGUL", 36, TextAnchor.MiddleCenter, ArcadeUiKit.ColGold, new Vector2(0.47f, 0.12f), new Vector2(0.69f, 0.21f));
-            ArcadeUiKit.MakeText(canvas.transform, "LblBear", "THE BEAR TACTICIAN", 32, TextAnchor.MiddleCenter, ArcadeUiKit.ColCyan, new Vector2(0.72f, 0.12f), new Vector2(0.97f, 0.21f));
+            ArcadeUiKit.MakeText(canvas.transform, "LblMogul", "THE MOGUL", 36, TextAnchor.MiddleCenter, ArcadeUiKit.ColGold, new Vector2(0.47f, 0.10f), new Vector2(0.69f, 0.19f));
+            ArcadeUiKit.MakeText(canvas.transform, "LblBear", "THE BEAR TACTICIAN", 32, TextAnchor.MiddleCenter, ArcadeUiKit.ColCyan, new Vector2(0.72f, 0.10f), new Vector2(0.97f, 0.19f));
 
-            // Footer
-            ArcadeUiKit.MakeBox(canvas.transform, "FootStrip", new Vector2(0f, 0f), new Vector2(1f, 0.075f), new Color(0.02f, 0.03f, 0.06f, 0.94f));
-            ArcadeUiKit.MakeText(canvas.transform, "FootL", "WASD / D-PAD: NAVIGATE   •   CLICK / ENTER: SELECT   •   DHC & TEAM SUPERS ENABLED", 19, TextAnchor.MiddleLeft, Color.white, new Vector2(0.03f, 0f), new Vector2(0.78f, 0.075f));
-            ArcadeUiKit.MakeArcadeButton(canvas.transform, "BtnSplashBack", "TITLE SCREEN", 17, new Color(0.22f, 0.25f, 0.35f), new Vector2(0.84f, 0.01f), new Vector2(0.97f, 0.065f), () => GameSession25D.Instance.LoadScene(GameSession25D.SceneSplash), null, false);
+            ArcadeUiKit.MakeArcadeButton(canvas.transform, "BtnSplashBack", "TITLE SCREEN", 17, new Color(0.22f, 0.25f, 0.35f), new Vector2(0.84f, 0.025f), new Vector2(0.97f, 0.080f), () => GameSession25D.Instance.LoadScene(GameSession25D.SceneSplash), null, false);
 
             BuildOptionsPopup(canvas.transform);
         }

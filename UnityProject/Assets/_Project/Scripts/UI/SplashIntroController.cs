@@ -23,8 +23,6 @@ namespace Fighter.UI
         public HD2DAssetCatalogSO ArtCatalog;
         public Sprite CardGoldSprite;
 
-        private CanvasGroup _act1StudioGroup;
-        private RectTransform _studioSweepBar;
         private RectTransform _speedBurstPivot;
 
         private CanvasGroup _act2MontageGroup;
@@ -88,31 +86,13 @@ namespace Fighter.UI
             }
 
             // =====================================================================
-            // ACT 1: Studio Emblem + Metallic Light-Sweep Glint
-            // =====================================================================
-            var act1Go = new GameObject("Act1_Studio");
-            act1Go.transform.SetParent(canvas.transform, false);
-            ArcadeUiKit.SetRect(act1Go.AddComponent<RectTransform>(), Vector2.zero, Vector2.one);
-            _act1StudioGroup = act1Go.AddComponent<CanvasGroup>();
-
-            ArcadeUiKit.MakeBox(act1Go.transform, "StdStripe", new Vector2(0.08f, 0.37f), new Vector2(0.92f, 0.65f), new Color(0.04f, 0.06f, 0.14f, 0.90f));
-            ArcadeUiKit.MakeBox(act1Go.transform, "StdTopBar", new Vector2(0.08f, 0.642f), new Vector2(0.92f, 0.655f), ArcadeUiKit.ColGold);
-            ArcadeUiKit.MakeBox(act1Go.transform, "StdBotBar", new Vector2(0.08f, 0.365f), new Vector2(0.92f, 0.378f), ArcadeUiKit.ColCyan);
-            ArcadeUiKit.MakeText(act1Go.transform, "StdTitle", "GLOBAL CLASH STUDIOS", 68, TextAnchor.MiddleCenter, ArcadeUiKit.ColGold, new Vector2(0.08f, 0.48f), new Vector2(0.92f, 0.64f));
-            ArcadeUiKit.MakeText(act1Go.transform, "StdSub", "HD-2D ILLUSTRATED  •  13 WORLD ARCHETYPES  •  60Hz ROLLBACK ENGINE", 24, TextAnchor.MiddleCenter, ArcadeUiKit.ColCyan, new Vector2(0.08f, 0.38f), new Vector2(0.92f, 0.49f));
-
-            var sweepImg = ArcadeUiKit.MakeBox(act1Go.transform, "LightSweep", new Vector2(0f, 0.35f), new Vector2(0.14f, 0.67f), new Color(1f, 0.98f, 0.85f, 0.35f));
-            sweepImg.rectTransform.localRotation = Quaternion.Euler(0f, 0f, -18f);
-            _studioSweepBar = sweepImg.rectTransform;
-
-            // =====================================================================
-            // ACT 2: Fast-Cut Anime Fighter Showcase Montage (Diagonal Comic Split)
+            // ACT 1: Fast-Cut Anime Fighter Showcase Montage (Diagonal Comic Split)
             // =====================================================================
             var act2Go = new GameObject("Act2_Montage");
             act2Go.transform.SetParent(canvas.transform, false);
             ArcadeUiKit.SetRect(act2Go.AddComponent<RectTransform>(), Vector2.zero, Vector2.one);
             _act2MontageGroup = act2Go.AddComponent<CanvasGroup>();
-            _act2MontageGroup.alpha = 0f;
+            _act2MontageGroup.alpha = 1f;
 
             // Left Fighter Panel (Gold/Crimson)
             var leftP = ArcadeUiKit.MakeBox(act2Go.transform, "LeftPanel", new Vector2(-0.04f, 0.14f), new Vector2(0.51f, 0.90f), new Color(0.14f, 0.08f, 0.04f, 0.96f));
@@ -244,10 +224,10 @@ namespace Fighter.UI
         {
             FighterAudioManager.Instance?.UnlockWebAudio();
             FighterAudioManager.Instance?.PlayUiConfirm();
-            // Pressing any key during Act 1/2 jumps straight into the animated Title Screen; pressing on Title enters Main Menu!
-            if (_t < 5.8f)
+            // Pressing any key during montage/clash jumps straight into the animated Title Screen; pressing on Title enters Main Menu!
+            if (_t < 4.30f)
             {
-                _t = 5.85f;
+                _t = 4.35f;
                 _flashAlpha = 0.95f;
                 FighterAudioManager.Instance?.PlayMusic(MusicTrackKind.Title);
                 return;
@@ -267,7 +247,7 @@ namespace Fighter.UI
             _t += Time.deltaTime;
 
             // Continuous attract-mode loop if player watches the title screen for >18s
-            if (_t > 19.5f)
+            if (_t > 18.0f)
             {
                 _t = 0f;
                 _lastBeat = -1;
@@ -285,31 +265,14 @@ namespace Fighter.UI
                 _flashOverlay.color = new Color(1f, 0.98f, 0.92f, _flashAlpha);
             }
 
-            // === ACT 1 (0.0s - 1.5s): Studio Identity + Metallic Light Sweep ===
-            if (_t < 1.5f)
+            // === ACT 1 (0.0s - 3.6s): 3-Beat Anime Fighter Showcase Montage ===
+            if (_t < 3.6f)
             {
-                float enter = CurveTween.EaseOutExpo(Mathf.Clamp01(_t / 0.45f));
-                float exit = _t > 1.22f ? 1f - (_t - 1.22f) / 0.28f : 1f;
-                _act1StudioGroup.alpha = Mathf.Clamp01(enter * exit);
-                _act1StudioGroup.transform.localScale = Vector3.one * Mathf.Lerp(1.22f, 1.00f, enter);
-
-                float sweepX = Mathf.Lerp(-0.15f, 1.15f, Mathf.Clamp01((_t - 0.25f) / 0.85f));
-                _studioSweepBar.anchorMin = new Vector2(sweepX, 0.34f);
-                _studioSweepBar.anchorMax = new Vector2(sweepX + 0.14f, 0.68f);
-
-                _act2MontageGroup.alpha = 0f;
-                _act3ClashGroup.alpha = 0f;
-                _titleGroup.alpha = 0f;
-            }
-            // === ACT 2 (1.5s - 5.1s): 3-Beat Anime Fighter Showcase Montage ===
-            else if (_t < 5.1f)
-            {
-                _act1StudioGroup.alpha = 0f;
                 _act2MontageGroup.alpha = 1f;
                 _act3ClashGroup.alpha = 0f;
                 _titleGroup.alpha = 0f;
 
-                float mt = _t - 1.5f;
+                float mt = _t;
                 int beat = Mathf.Clamp((int)(mt / 1.2f), 0, _montageBeats.Length - 1);
                 float bt = (mt % 1.2f) / 1.2f;
 
@@ -336,15 +299,14 @@ namespace Fighter.UI
                     _rightSpriteImg.sprite = PickMontageSprite(bR, bt);
                 }
             }
-            // === ACT 3a (5.1s - 5.85s): High-Speed Center Clash Impact ===
-            else if (_t < 5.85f)
+            // === ACT 2a (3.6s - 4.35s): High-Speed Center Clash Impact ===
+            else if (_t < 4.35f)
             {
-                _act1StudioGroup.alpha = 0f;
                 _act2MontageGroup.alpha = 0f;
                 _act3ClashGroup.alpha = 1f;
                 _titleGroup.alpha = 0f;
 
-                float ct = (_t - 5.1f) / 0.75f;
+                float ct = (_t - 3.6f) / 0.75f;
                 float rush = CurveTween.EaseOutExpo(Mathf.Clamp01(ct / 0.35f));
                 float shake = ct > 0.32f ? Mathf.Sin(ct * 95f) * (1f - ct) * 28f : 0f;
                 _clashLeftChar.anchoredPosition = new Vector2(Mathf.Lerp(-520f, 95f, rush) + shake, shake * 0.4f);
@@ -358,14 +320,13 @@ namespace Fighter.UI
 
                 if (ct > 0.88f) _flashAlpha = Mathf.Max(_flashAlpha, 0.96f);
             }
-            // === ACT 3b (5.85s+): Living Animated Title Screen (Parallax + Electric Pulse + Rising Embers) ===
+            // === ACT 2b (4.35s+): Living Animated Title Screen (Parallax + Electric Pulse + Rising Embers) ===
             else
             {
-                _act1StudioGroup.alpha = 0f;
                 _act2MontageGroup.alpha = 0f;
                 _act3ClashGroup.alpha = 0f;
 
-                float lt = _t - 5.85f;
+                float lt = _t - 4.35f;
                 float slam = CurveTween.EaseOutExpo(Mathf.Clamp01(lt / 0.45f));
                 _titleGroup.alpha = Mathf.Clamp01(lt / 0.18f);
 
